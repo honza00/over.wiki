@@ -1,12 +1,12 @@
 # Easy
 
-## Data acquisition
+### Data acquisition
 (Software engineer)
 
-## Benchmark
+### Benchmark
 (Software engineer)
 
-## ML method comparison
+### ML method comparison
 (Computer science)
 
 # Hard
