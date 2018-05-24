@@ -29,8 +29,9 @@ Here are relevant articles, codes and google search results that were found on t
 1. [Fake News Detection on Social Media: A Data Mining Perspective](http://www.kdd.org/exploration_files/19-1-Article2.pdf)
 2. [Exploiting Tri-Relationship for Fake News Detection](https://arxiv.org/pdf/1712.07709.pdf)
 3. [Fighting Fake News](https://minyoungg.github.io/selfconsistency/)
-3. [Fake News Challange](http://www.fakenewschallenge.org/)
-4. [Fake News AI](http://www.fakenewsai.com/)
+4. [Fake News Challange](http://www.fakenewschallenge.org/)
+5. [Fake News AI](http://www.fakenewsai.com/)
+6. [The US military is funding an effort to catch deepfakes and other AI trickery](https://www.technologyreview.com/s/611146/the-us-military-is-funding-an-effort-to-catch-deepfakes-and-other-ai-trickery/)
 
 ## Blog posts & code
 1. [Datacamp: Detecting Fake News with Scikit-Learn](https://www.datacamp.com/community/tutorials/scikit-learn-fake-news)
